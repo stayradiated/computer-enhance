@@ -1,0 +1,6 @@
+default:
+    nasm ./listing_0037_single_register_mov.asm
+    diff -s ./listing_0037_single_register_mov.asm <(go run main.go --file ./listing_0037_single_register_mov)
+
+    nasm ./listing_0038_many_register_mov.asm
+    diff -s ./listing_0038_many_register_mov.asm <(go run main.go --file ./listing_0038_many_register_mov)
